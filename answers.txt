@@ -1,0 +1,12 @@
+profile.html:
+1. Page Background Color: background-color, #0f172a
+2. Job Title Color: .title, #38bdf8
+3. Hover State: background-color: #0284c7;
+                color: #ffffff;
+                transform: translateY(-2px);
+
+
+event.html:
+4. Card Border Color: border, #ec4899 Pink
+5. Text Size: font-size: 1.8rem;
+6. Rounded Corners:  border-radius: 20px;
